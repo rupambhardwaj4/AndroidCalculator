@@ -1,3 +1,8 @@
+```text
+AndroidCalculator / repository
+$ cat README.md
+```
+
 # Android Calculator ✅
 
 A collaborative project built with **Flutter** to practice teamwork, Git/GitHub workflows, and mobile app development.  
